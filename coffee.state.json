@@ -1,0 +1,10 @@
+{
+  "stock": {
+    "beans": 68,
+    "milk": 150,
+    "sugar": 0,
+    "water": 290
+  },
+  "orders": 4,
+  "revenue": 700
+}
